@@ -1,0 +1,120 @@
+{
+  "variants": {
+    "east=false,lit=false,north=false,south=false,west=false": {
+      "model": "runelink:block/chalk_dot"
+    },
+    "east=false,lit=true,north=false,south=false,west=false": {
+      "model": "runelink:block/chalk_dot_lit"
+    },
+    "east=false,lit=false,north=true,south=false,west=false": {
+      "model": "runelink:block/chalk_end"
+    },
+    "east=false,lit=true,north=true,south=false,west=false": {
+      "model": "runelink:block/chalk_end_lit"
+    },
+    "east=true,lit=false,north=false,south=false,west=false": {
+      "model": "runelink:block/chalk_end",
+      "y": 90
+    },
+    "east=true,lit=true,north=false,south=false,west=false": {
+      "model": "runelink:block/chalk_end_lit",
+      "y": 90
+    },
+    "east=true,lit=false,north=true,south=false,west=false": {
+      "model": "runelink:block/chalk_corner"
+    },
+    "east=true,lit=true,north=true,south=false,west=false": {
+      "model": "runelink:block/chalk_corner_lit"
+    },
+    "east=false,lit=false,north=false,south=true,west=false": {
+      "model": "runelink:block/chalk_end",
+      "y": 180
+    },
+    "east=false,lit=true,north=false,south=true,west=false": {
+      "model": "runelink:block/chalk_end_lit",
+      "y": 180
+    },
+    "east=false,lit=false,north=true,south=true,west=false": {
+      "model": "runelink:block/chalk_straight"
+    },
+    "east=false,lit=true,north=true,south=true,west=false": {
+      "model": "runelink:block/chalk_straight_lit"
+    },
+    "east=true,lit=false,north=false,south=true,west=false": {
+      "model": "runelink:block/chalk_corner",
+      "y": 90
+    },
+    "east=true,lit=true,north=false,south=true,west=false": {
+      "model": "runelink:block/chalk_corner_lit",
+      "y": 90
+    },
+    "east=true,lit=false,north=true,south=true,west=false": {
+      "model": "runelink:block/chalk_tee",
+      "y": 90
+    },
+    "east=true,lit=true,north=true,south=true,west=false": {
+      "model": "runelink:block/chalk_tee_lit",
+      "y": 90
+    },
+    "east=false,lit=false,north=false,south=false,west=true": {
+      "model": "runelink:block/chalk_end",
+      "y": 270
+    },
+    "east=false,lit=true,north=false,south=false,west=true": {
+      "model": "runelink:block/chalk_end_lit",
+      "y": 270
+    },
+    "east=false,lit=false,north=true,south=false,west=true": {
+      "model": "runelink:block/chalk_corner",
+      "y": 270
+    },
+    "east=false,lit=true,north=true,south=false,west=true": {
+      "model": "runelink:block/chalk_corner_lit",
+      "y": 270
+    },
+    "east=true,lit=false,north=false,south=false,west=true": {
+      "model": "runelink:block/chalk_straight",
+      "y": 90
+    },
+    "east=true,lit=true,north=false,south=false,west=true": {
+      "model": "runelink:block/chalk_straight_lit",
+      "y": 90
+    },
+    "east=true,lit=false,north=true,south=false,west=true": {
+      "model": "runelink:block/chalk_tee"
+    },
+    "east=true,lit=true,north=true,south=false,west=true": {
+      "model": "runelink:block/chalk_tee_lit"
+    },
+    "east=false,lit=false,north=false,south=true,west=true": {
+      "model": "runelink:block/chalk_corner",
+      "y": 180
+    },
+    "east=false,lit=true,north=false,south=true,west=true": {
+      "model": "runelink:block/chalk_corner_lit",
+      "y": 180
+    },
+    "east=false,lit=false,north=true,south=true,west=true": {
+      "model": "runelink:block/chalk_tee",
+      "y": 270
+    },
+    "east=false,lit=true,north=true,south=true,west=true": {
+      "model": "runelink:block/chalk_tee_lit",
+      "y": 270
+    },
+    "east=true,lit=false,north=false,south=true,west=true": {
+      "model": "runelink:block/chalk_tee",
+      "y": 180
+    },
+    "east=true,lit=true,north=false,south=true,west=true": {
+      "model": "runelink:block/chalk_tee_lit",
+      "y": 180
+    },
+    "east=true,lit=false,north=true,south=true,west=true": {
+      "model": "runelink:block/chalk_cross"
+    },
+    "east=true,lit=true,north=true,south=true,west=true": {
+      "model": "runelink:block/chalk_cross_lit"
+    }
+  }
+}

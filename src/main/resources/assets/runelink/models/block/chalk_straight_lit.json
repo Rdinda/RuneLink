@@ -1,0 +1,6 @@
+{
+  "parent": "runelink:block/chalk",
+  "textures": {
+    "line": "runelink:block/chalk_straight_lit"
+  }
+}

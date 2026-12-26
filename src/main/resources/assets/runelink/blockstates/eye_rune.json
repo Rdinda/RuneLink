@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "runelink:block/eye_rune"
+    },
+    "lit=true": {
+      "model": "runelink:block/eye_rune_lit"
+    }
+  }
+}

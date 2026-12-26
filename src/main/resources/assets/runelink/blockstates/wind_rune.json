@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "runelink:block/wind_rune"
+    },
+    "lit=true": {
+      "model": "runelink:block/wind_rune_lit"
+    }
+  }
+}

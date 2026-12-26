@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "runelink:block/flame_rune"
+    },
+    "lit=true": {
+      "model": "runelink:block/flame_rune_lit"
+    }
+  }
+}

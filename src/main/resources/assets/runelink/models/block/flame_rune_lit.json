@@ -1,0 +1,6 @@
+{
+  "parent": "runelink:block/rune",
+  "textures": {
+    "top": "runelink:block/flame_rune_lit"
+  }
+}
