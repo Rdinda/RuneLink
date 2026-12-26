@@ -6,10 +6,12 @@ import dev.runelink.block.RuneBlock;
 import dev.runelink.block.RuneBlockEntity;
 import dev.runelink.rune.Report;
 import dev.runelink.rune.Rune;
+import java.util.List;
 import java.util.stream.IntStream;
 import java.util.stream.Stream;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.nbt.CompoundTag;
@@ -23,6 +25,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.GameType;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
@@ -153,6 +156,39 @@ public final class CircleGameTests {
                     expect(helper, TARGET, Items.IRON_INGOT, 1);
                 })
                 .thenSucceed();
+    }
+
+    /** Sem a runa que ligou o círculo, ele se desliga por inteiro, inclusive a runa que estava agindo. */
+    @GameTest(template = TEMPLATE, timeoutTicks = 100)
+    public static void breakingTheKeeperTurnsEverythingOff(GameTestHelper helper) {
+        draw(helper);
+        put(helper, SOURCE, new ItemStack(Items.RAW_IRON));
+        helper.startSequence()
+                .thenExecuteAfter(5, () -> helper.useBlock(EYE))
+                .thenExecuteAfter(30, () -> {
+                    helper.assertBlockProperty(FLAME, RuneBlock.LIT, true);
+                    helper.destroyBlock(EYE);
+                })
+                .thenExecuteAfter(5, () -> {
+                    helper.assertBlockProperty(FLAME, RuneBlock.LIT, false);
+                    expectLit(helper, false);
+                    expect(helper, SOURCE, Items.RAW_IRON, 1);
+                    expect(helper, TARGET, Items.IRON_INGOT, 0);
+                })
+                .thenSucceed();
+    }
+
+    /** Um arquivo de receita ou de saque com erro só aparece no log. */
+    @GameTest(template = TEMPLATE)
+    public static void recipesAndDropsLoad(GameTestHelper helper) {
+        helper.assertTrue(helper.getLevel().getRecipeManager().byKey(RuneLink.id("chalk")).isPresent(), "receita do giz");
+        for (Rune rune : Rune.values()) {
+            RuneBlock block = RuneLink.rune(rune);
+            helper.assertTrue(helper.getLevel().getRecipeManager().byKey(BuiltInRegistries.BLOCK.getKey(block)).isPresent(), "receita de " + block);
+            List<ItemStack> drops = Block.getDrops(block.defaultBlockState(), helper.getLevel(), helper.absolutePos(EYE), null);
+            helper.assertTrue(drops.size() == 1 && drops.getFirst().is(block.asItem()), "saque de " + block);
+        }
+        helper.succeed();
     }
 
     /** O minério retirado durante a fusão não vira lingote. */

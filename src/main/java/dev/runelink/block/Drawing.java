@@ -34,7 +34,7 @@ public final class Drawing {
         }
     }
 
-    static void lightRune(Level level, BlockPos pos, boolean lit) {
+    public static void lightRune(Level level, BlockPos pos, boolean lit) {
         BlockState state = level.isLoaded(pos) ? level.getBlockState(pos) : null;
         if (state != null && state.getBlock() instanceof RuneBlock && state.getValue(RuneBlock.LIT) != lit) {
             level.setBlock(pos, state.setValue(RuneBlock.LIT, lit), QUIET);

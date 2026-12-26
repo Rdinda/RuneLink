@@ -65,7 +65,7 @@ Quando o Vento não consegue entregar, o plano segue: outro Vento adiante serve 
 
 - Uma das runas é a guardiã: guarda que o círculo está ligado e roda o programa. Cada runa age por 8 ticks, a Chama pelo tempo da receita, e o ciclo descansa 20 ticks.
 - Mudar uma linha ou runa agenda uma leitura para o tick seguinte. Sem mudança, nada é relido.
-- Um círculo ligado que se quebra fica parado, com o motivo nas runas, e volta sozinho ao ser consertado.
+- Um círculo ligado que se quebra fica parado, com o motivo nas runas, e volta sozinho ao ser consertado. Se quem saiu foi a guardiã, ele se desliga e precisa de um novo toque.
 - As linhas brilham enquanto o círculo está ligado, e cada runa acende na sua vez.
 
 ## Pendências conhecidas

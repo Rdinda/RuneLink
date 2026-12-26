@@ -47,7 +47,12 @@ public record Circle(Tracing tracing, List<BlockPos> runes, @Nullable Fault faul
         List<RuneBlockEntity> keepers = runes.stream().filter(RuneBlockEntity::isKeeper).toList();
         keepers.stream().skip(1).forEach(RuneBlockEntity::release);
 
-        Drawing.light(level, circle.tracing.cells(), circle.fault == null && !keepers.isEmpty());
+        boolean running = circle.fault == null && !keepers.isEmpty();
+        Drawing.light(level, circle.tracing.cells(), running);
+        if (!running) {
+            // A guardiã pode ter sido quebrada com outra runa acesa.
+            circle.runes.forEach(pos -> Drawing.lightRune(level, pos, false));
+        }
         if (circle.fault != null) {
             Report problem = Report.blocked(circle.problem());
             runes.forEach(rune -> rune.show(problem));

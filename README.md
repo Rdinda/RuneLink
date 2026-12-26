@@ -68,7 +68,7 @@ Without a Flame, the circle just moves items from one chest to the other.
 - Each point of the circle connects to exactly two others, on the same level. Lines side by side connect to each other.
 - The limits are 128 blocks of line and runes, and 16 runes, per circle.
 - Each Eye and each Wind needs exactly one chest beside it.
-- If a line breaks, the circle stops, says where, and continues on its own once repaired.
+- If a line breaks, the circle stops, says where, and continues on its own once repaired. Only breaking the rune you started it from turns it off.
 
 ### Recipes
 

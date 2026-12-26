@@ -68,7 +68,7 @@ Sem a Chama, o círculo só leva itens de um baú para o outro.
 - Cada ponto do círculo se liga a exatamente dois outros, na mesma altura. Linhas lado a lado se ligam entre si.
 - Os limites são 128 blocos de linha e runas, e 16 runas, por círculo.
 - Cada Olho e cada Vento precisa de exatamente um baú ao lado.
-- Se uma linha se apaga, o círculo para, diz onde foi e continua sozinho depois de consertado.
+- Se uma linha se apaga, o círculo para, diz onde foi e continua sozinho depois de consertado. Só quebrar a runa em que você clicou para ligar o desliga.
 
 ### Receitas
 
